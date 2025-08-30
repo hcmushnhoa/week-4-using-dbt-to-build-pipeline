@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: staging
+    database: taxi-ride-ny
+    schema: trip_all_data
+    tables: 
+      - name: yellow_tripdata
+      - name: green_tripdata
